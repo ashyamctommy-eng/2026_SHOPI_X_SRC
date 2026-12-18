@@ -9,7 +9,7 @@ import random
 import os
 import httpx
 
-CHECKER_API  = os.environ.get("CHECKER_API_URL", "http://40.160.250.205/shopify")
+CHECKER_API  = os.environ.get("CHECKER_API_URL", "http://40.160.250.205")
 _API_TIMEOUT = httpx.Timeout(connect=5.0, read=30.0, write=5.0, pool=10.0)
 
 _http_client: httpx.AsyncClient | None = None
@@ -64,7 +64,7 @@ async def _call_checker_api(shop_url: str, card: str, proxy_raw: str) -> dict:
     Raises on connection error or non-200 response.
     """
     c = await _get_client()
-    r = await c.post(f"{CHECKER_API}/check", json={
+    r = await c.post(f"{CHECKER_API}/shopify", json={
         "card":     card,
         "shop_url": shop_url,
         "proxy":    proxy_raw,
