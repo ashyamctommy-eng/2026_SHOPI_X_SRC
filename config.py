@@ -8,7 +8,7 @@ API_HASH  =     os.environ.get('API_HASH',  '')     # your Telegram API hash
 BOT_TOKEN =     os.environ.get('BOT_TOKEN', '')     # your bot token from @BotFather
 TG_API    = f"https://api.telegram.org/bot{BOT_TOKEN}"
 
-BOT_BRAND      = 'AUTOSHOPIFY'
+BOT_BRAND      = 'AUTOSHOPIFY🇰🇪'
 OWNER_NAME     = 'P.o.Riot'                        # display name shown in bot messages
 OWNER_USERNAME = '@Poriot_ke'                     # your Telegram username (without @)
 OWNER_ID       = 5541778617                               # your Telegram user ID (integer)
